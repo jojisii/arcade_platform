@@ -1,0 +1,66 @@
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.AssemblyReference.cache
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfoInputs.cache
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfo.cs
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.CoreCompileInputs.cache
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.deps.json
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.runtimeconfig.json
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.pdb
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/Raylib-cs.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/linux-x64/native/libraylib.so
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-arm64/native/libraylib.dylib
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-x64/native/libraylib.dylib
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x64/native/raylib.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x86/native/raylib.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePl.0E024DFB.Up2Date
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/refint/ArcadePlatform.dll
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.pdb
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.genruntimeconfig.cache
+/Users/mac/RiderProjects/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ref/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.exe
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.deps.json
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.runtimeconfig.json
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.pdb
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/Raylib-cs.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/linux-x64/native/libraylib.so
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-arm64/native/libraylib.dylib
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-x64/native/libraylib.dylib
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x64/native/raylib.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x86/native/raylib.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.AssemblyReference.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfoInputs.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfo.cs
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.CoreCompileInputs.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePl.0E024DFB.Up2Date
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/refint/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.pdb
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.genruntimeconfig.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Debug/net8.0/ref/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.deps.json
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.runtimeconfig.json
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/ArcadePlatform.pdb
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/Raylib-cs.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/runtimes/linux-x64/native/libraylib.so
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-arm64/native/libraylib.dylib
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/runtimes/osx-x64/native/libraylib.dylib
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x64/native/raylib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Debug/net8.0/runtimes/win-x86/native/raylib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.AssemblyReference.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfoInputs.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.AssemblyInfo.cs
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.csproj.CoreCompileInputs.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePl.0E024DFB.Up2Date
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/refint/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.pdb
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ArcadePlatform.genruntimeconfig.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Debug/net8.0/ref/ArcadePlatform.dll

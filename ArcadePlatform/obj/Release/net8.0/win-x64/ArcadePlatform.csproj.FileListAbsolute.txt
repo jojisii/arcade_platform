@@ -1,0 +1,395 @@
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.exe
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.deps.json
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.runtimeconfig.json
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.pdb
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Raylib-cs.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/raylib.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.CSharp.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.VisualBasic.Core.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.VisualBasic.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.Win32.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.Win32.Registry.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.AppContext.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Buffers.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Concurrent.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Immutable.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.NonGeneric.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Specialized.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.Annotations.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.DataAnnotations.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.EventBasedAsync.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.TypeConverter.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Configuration.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Console.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Core.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.Common.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.DataSetExtensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Contracts.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Debug.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.DiagnosticSource.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.FileVersionInfo.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Process.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.StackTrace.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.TextWriterTraceListener.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Tools.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.TraceSource.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Tracing.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Drawing.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Drawing.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Dynamic.Runtime.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Formats.Asn1.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Formats.Tar.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.Calendars.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.Extensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.Brotli.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.FileSystem.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.ZipFile.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.AccessControl.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.DriveInfo.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.Watcher.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.IsolatedStorage.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.MemoryMappedFiles.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Pipes.AccessControl.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Pipes.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.UnmanagedMemoryStream.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Expressions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Parallel.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Queryable.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Memory.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Http.Json.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Http.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.HttpListener.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Mail.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.NameResolution.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.NetworkInformation.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Ping.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Quic.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Requests.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Security.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.ServicePoint.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Sockets.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebClient.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebHeaderCollection.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebProxy.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebSockets.Client.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebSockets.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Numerics.Vectors.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Numerics.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ObjectModel.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.CoreLib.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.DataContractSerialization.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Uri.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Xml.Linq.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Xml.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.DispatchProxy.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.ILGeneration.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.Lightweight.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Extensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Metadata.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.TypeExtensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.Reader.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.ResourceManager.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.Writer.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.CompilerServices.Unsafe.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.CompilerServices.VisualC.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Extensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Handles.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.JavaScript.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.RuntimeInformation.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Intrinsics.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Loader.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Numerics.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Formatters.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Json.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Xml.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.AccessControl.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Claims.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Algorithms.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Cng.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Csp.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Encoding.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.OpenSsl.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Primitives.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.X509Certificates.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Principal.Windows.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Principal.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.SecureString.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ServiceModel.Web.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ServiceProcess.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.CodePages.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.Extensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encodings.Web.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Json.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.RegularExpressions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Channels.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Overlapped.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Dataflow.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Extensions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Parallel.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Thread.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.ThreadPool.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Timer.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Transactions.Local.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Transactions.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.ValueTuple.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Web.HttpUtility.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Web.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Windows.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.Linq.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.ReaderWriter.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.Serialization.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XDocument.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XPath.XDocument.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XPath.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XmlDocument.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XmlSerializer.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/WindowsBase.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/mscorlib.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/netstandard.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.DiaSymReader.Native.amd64.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.Native.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/clretwrc.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/clrgc.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/clrjit.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/coreclr.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/createdump.exe
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/hostfxr.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/hostpolicy.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/mscordaccore.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/mscordaccore_amd64_amd64_8.0.2225.52707.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/mscordbi.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/mscorrc.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/bin/Release/net8.0/win-x64/msquic.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.csproj.AssemblyReference.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.AssemblyInfoInputs.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.AssemblyInfo.cs
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.csproj.CoreCompileInputs.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePl.0E024DFB.Up2Date
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/refint/ArcadePlatform.dll
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.pdb
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.genruntimeconfig.cache
+C:/Users/pale_avenger/source/repos/ArcadePlatform/ArcadePlatform/ArcadePlatform/obj/Release/net8.0/win-x64/ref/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/net8.0/win-x64/raylib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/ArcadePlatform.exe
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Raylib-cs.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/raylib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.CSharp.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.VisualBasic.Core.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.VisualBasic.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.Win32.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.Win32.Registry.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.AppContext.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Buffers.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Concurrent.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Immutable.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.NonGeneric.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.Specialized.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Collections.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.Annotations.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.DataAnnotations.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.EventBasedAsync.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.TypeConverter.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ComponentModel.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Configuration.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Console.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Core.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.Common.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.DataSetExtensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Data.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Contracts.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Debug.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.DiagnosticSource.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.FileVersionInfo.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Process.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.StackTrace.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.TextWriterTraceListener.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Tools.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.TraceSource.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Diagnostics.Tracing.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Drawing.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Drawing.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Dynamic.Runtime.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Formats.Asn1.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Formats.Tar.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.Calendars.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.Extensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Globalization.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.Brotli.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.FileSystem.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.ZipFile.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.AccessControl.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.DriveInfo.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.Watcher.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.FileSystem.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.IsolatedStorage.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.MemoryMappedFiles.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Pipes.AccessControl.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Pipes.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.UnmanagedMemoryStream.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Expressions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Parallel.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.Queryable.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Linq.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Memory.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Http.Json.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Http.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.HttpListener.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Mail.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.NameResolution.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.NetworkInformation.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Ping.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Quic.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Requests.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Security.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.ServicePoint.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.Sockets.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebClient.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebHeaderCollection.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebProxy.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebSockets.Client.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.WebSockets.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Net.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Numerics.Vectors.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Numerics.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ObjectModel.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.CoreLib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.DataContractSerialization.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Uri.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Xml.Linq.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Private.Xml.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.DispatchProxy.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.ILGeneration.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.Lightweight.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Emit.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Extensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Metadata.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.TypeExtensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Reflection.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.Reader.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.ResourceManager.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Resources.Writer.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.CompilerServices.Unsafe.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.CompilerServices.VisualC.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Extensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Handles.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.JavaScript.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.RuntimeInformation.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.InteropServices.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Intrinsics.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Loader.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Numerics.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Formatters.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Json.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.Xml.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.Serialization.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Runtime.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.AccessControl.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Claims.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Algorithms.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Cng.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Csp.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Encoding.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.OpenSsl.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.Primitives.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.X509Certificates.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Cryptography.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Principal.Windows.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.Principal.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.SecureString.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Security.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ServiceModel.Web.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ServiceProcess.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.CodePages.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.Extensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encoding.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Encodings.Web.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.Json.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Text.RegularExpressions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Channels.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Overlapped.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Dataflow.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Extensions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.Parallel.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Tasks.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Thread.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.ThreadPool.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.Timer.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Threading.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Transactions.Local.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Transactions.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.ValueTuple.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Web.HttpUtility.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Web.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Windows.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.Linq.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.ReaderWriter.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.Serialization.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XDocument.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XPath.XDocument.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XPath.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XmlDocument.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.XmlSerializer.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.Xml.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/WindowsBase.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/mscorlib.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/netstandard.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/Microsoft.DiaSymReader.Native.amd64.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/System.IO.Compression.Native.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/clretwrc.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/clrgc.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/clrjit.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/coreclr.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/createdump.exe
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/hostfxr.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/hostpolicy.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/mscordaccore.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/mscordaccore_amd64_amd64_8.0.2025.41914.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/mscordbi.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/mscorrc.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/bin/Release/net8.0/win-x64/msquic.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.csproj.AssemblyReference.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.AssemblyInfoInputs.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.AssemblyInfo.cs
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.csproj.CoreCompileInputs.cache
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePl.0E024DFB.Up2Date
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/refint/ArcadePlatform.dll
+/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/obj/Release/net8.0/win-x64/ArcadePlatform.pdb

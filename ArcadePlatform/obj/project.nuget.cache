@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3IYij5x5fd0=",
+  "success": true,
+  "projectFilePath": "/Users/mac/Downloads/Telegram Desktop/ArcadePlatform/ArcadePlatformNik/ArcadePlatform/ArcadePlatform.csproj",
+  "expectedPackageFiles": [
+    "/Users/mac/.nuget/packages/raylib-cs/7.0.2/raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

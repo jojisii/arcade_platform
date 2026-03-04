@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pale_avenger\\source\\repos\\ArcadePlatform\\ArcadePlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{632A1C5E-EAEE-452C-B092-3202991F1120}|ArcadePlatform\\ArcadePlatform.csproj|c:\\users\\pale_avenger\\source\\repos\\arcadeplatform\\arcadeplatform\\arcadeplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{632A1C5E-EAEE-452C-B092-3202991F1120}|ArcadePlatform\\ArcadePlatform.csproj|solutionrelative:arcadeplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{632A1C5E-EAEE-452C-B092-3202991F1120}|ArcadePlatform\\ArcadePlatform.csproj|c:\\users\\pale_avenger\\source\\repos\\arcadeplatform\\arcadeplatform\\arcadeplatform\\src\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{632A1C5E-EAEE-452C-B092-3202991F1120}|ArcadePlatform\\ArcadePlatform.csproj|solutionrelative:arcadeplatform\\src\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PingpongGame.cs",
+              "DocumentMoniker": "C:\\Users\\pale_avenger\\source\\repos\\ArcadePlatform\\ArcadePlatform\\ArcadePlatform\\src\\pingpong\\PingpongGame.cs",
+              "RelativeDocumentMoniker": "ArcadePlatform\\src\\pingpong\\PingpongGame.cs",
+              "ToolTip": "C:\\Users\\pale_avenger\\source\\repos\\ArcadePlatform\\ArcadePlatform\\ArcadePlatform\\src\\pingpong\\PingpongGame.cs",
+              "RelativeToolTip": "ArcadePlatform\\src\\pingpong\\PingpongGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:54:09.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pale_avenger\\source\\repos\\ArcadePlatform\\ArcadePlatform\\ArcadePlatform\\Program.cs",
+              "RelativeDocumentMoniker": "ArcadePlatform\\Program.cs",
+              "ToolTip": "C:\\Users\\pale_avenger\\source\\repos\\ArcadePlatform\\ArcadePlatform\\ArcadePlatform\\Program.cs",
+              "RelativeToolTip": "ArcadePlatform\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:11:29.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
